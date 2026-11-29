@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+  <!-- Homepage -->
+  <url>
+    <loc>https://the-tree-of-life.io/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Service Subpages -->
+  <url>
+    <loc>https://the-tree-of-life.io/computational-biology.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/data-analysis.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/data-processing.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/data-restructuring.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/database-design.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/implementation-consulting.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/initial-consultation.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://the-tree-of-life.io/pipeline-restructuring.html</loc>
+    <priority>0.8</priority>
+  </url>
+</urlset>
